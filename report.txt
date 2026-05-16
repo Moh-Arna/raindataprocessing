@@ -1,0 +1,31 @@
+************************************
+Assignment 4 - Programming 2 - Winter 2026
+Report generated on Friday, May 15, 2026 10:19:56 p.m. by Mohammad Arnaout, 2576053
+Note rainfall is in cm and temperature is in Celsius.
+************************************
+
+Month        Total Rainfall   Highest Temp   Lowest Temp   Average Temp   Last Recorded Day
+JANUARY:     100              -21            -37           -29.00         January 31, 2024
+FEBRUARY:    101              -19            -27           -23.00         February 28, 2024
+MARCH:       40               8              -9            -0.50          March 29, 2024
+APRIL:       87               15             -4            5.50           April 30, 2024
+MAY:         120              20             4             12.00          May 30, 2024
+JUNE:        75               22             12            17.00          June 29, 2024
+JULY:        90               31             19            25.00          July 30, 2024
+AUGUST:      59               35             21            28.00          August 29, 2024
+SEPTEMBER:   79               26             9             17.50          September 30, 2024
+OCTOBER:     49               24             7             15.50          October 31, 2024
+NOVEMBER:    74               7              -7            0.00           November 29, 2024
+DECEMBER:    65               -1             -19           -10.00         December 30, 2024
+
+Detailed Statistics:
+
+The total rainfall for the year:                         939.00 cm
+
+The average monthly rainfall:                            78.25 cm
+
+The highest temperatures for the year:                   35.00 Celsius in AUGUST
+
+The lowest temperatures for the year:                    -37.00 Celsius in JANUARY
+
+The average of all the monthly average temperatures:     4.833 Celsius
